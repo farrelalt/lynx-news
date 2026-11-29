@@ -100,4 +100,104 @@ const NEWS = [
       "Sumber: Digital Trends, TechRepublic, Android Headlines. Ini kabar dari laporan rantai pasok, bukan pengumuman resmi."
     ]
   },
+    {
+    slug: "mpr-pilih-wapres-pengganti-gibran-11-desember",
+    title: "MPR Jadwalkan Pemilihan Wapres Pengganti Gibran pada 11 Desember",
+    subtitle: "Sugiono dan Andi Amran Sulaiman diusulkan Presiden Prabowo. Ini pertama kalinya mekanisme tersebut dijalankan sejak amendemen UUD 1945.",
+    category: "Nasional",
+    author: "Redaksi Lynx",
+    date: "2026-11-30",
+    image: "assets/images/Nasional/mpr-rapat-1.jpg",
+    caption: "Foto: @ahmadmuzani2 / Instagram",
+    content: [
+      "Majelis Permusyawaratan Rakyat (MPR) menjadwalkan sidang paripurna untuk memilih wakil presiden pengganti Gibran Rakabuming Raka pada Jumat, 11 Desember 2026. Dalam sidang itu, MPR akan memilih satu dari dua nama yang diusulkan Presiden Prabowo Subianto.",
+      { h: "Kronologi singkat" },
+      "Gibran menyerahkan surat pernyataan berhenti dari jabatan wakil presiden pada 12 November 2026. Sebelas hari kemudian, pada 23 November, Prabowo datang ke kompleks parlemen dan menyerahkan dua nama calon: Menteri Koordinator Bidang Pembangunan Manusia dan Kebudayaan Sugiono, serta Menteri Pertanian Andi Amran Sulaiman.",
+      "Menurut Prabowo, pengusulan itu dilakukan sesuai ketentuan konstitusi agar wakil presiden terpilih dapat menyelesaikan sisa masa jabatan hingga 2029. Pada hari yang sama, MPR memutuskan menggeser jadwal sidang paripurna dari semula 9 Desember menjadi 11 Desember.",
+      { h: "Mekanisme yang belum pernah dipakai" },
+      "Pasal 8 UUD 1945 mengatur bahwa jika wakil presiden berhenti di tengah masa jabatan, MPR harus bersidang paling lambat 60 hari untuk memilih pengganti dari dua calon yang diusulkan presiden. Wakil Ketua MPR Mohamad Sohibul Iman menyebut proses ini bersejarah karena belum pernah dijalankan sejak pemilihan presiden dan wakil presiden dilakukan langsung pada 2004.",
+      "Sohibul mengatakan, jika kedua calon dinyatakan \"clear and clean\" secara administrasi dan hukum, wakil presiden pengganti akan langsung diputuskan dalam paripurna. Namun jika ada calon yang tidak memenuhi syarat, MPR akan mengembalikan proses itu kepada Presiden untuk mengajukan dua nama baru.",
+      { list: [
+        "Pemilihan dilakukan lewat pemungutan suara di sidang paripurna, dengan opsi musyawarah mufakat.",
+        "Kedua calon wajib menyatakan kesiapan di paripurna sebelum pemilihan.",
+        "Calon dengan suara terbanyak ditetapkan sebagai wakil presiden, lalu dilantik."
+      ] },
+      { h: "Landasan hukum disiapkan" },
+      "Panitia Ad Hoc MPR, yang dibentuk pada 16 November, pada 25 November mengundang lima pakar hukum tata negara. Salah satunya Jimly Asshiddiqie, yang menurut keterangan panitia menilai kronologi pengunduran diri Gibran perlu dituangkan dalam ketetapan MPR agar posisi hukumnya jelas.",
+      "Panitia dijadwalkan kembali rapat pada Senin (30/11) untuk membedah draf aturan sebelum dibawa ke sidang paripurna. Jadwal bisa berubah mengikuti hasil verifikasi.",
+      "Sumber: CNN Indonesia, VIVA, Kompas.id, Investor.id, Demokratis. Periksa perkembangan terbaru sebelum menayangkan."
+    ]
+  },
+  {
+    slug: "bi-naikkan-suku-bunga-acuan-jadi-6-persen",
+    title: "BI Naikkan Suku Bunga Acuan Jadi 6 Persen untuk Jaga Rupiah",
+    subtitle: "Keputusan ini berbeda dari perkiraan sebagian besar ekonom yang memprediksi suku bunga ditahan.",
+    category: "Nasional",
+    author: "Redaksi Lynx",
+    date: "2026-11-30",
+    image: "assets/images/Nasional/BI1.png",
+    caption: "Infografis hasil Rapat Dewan Gubernur Bank Indonesia, 17-18 November 2026. Sumber: Bank Indonesia",
+    content: [
+      "Bank Indonesia menaikkan BI-Rate sebesar 25 basis poin menjadi 6,00 persen dalam Rapat Dewan Gubernur (RDG) pada 17-18 November 2026. Ini menjadi kenaikan pertama setelah BI menahan suku bunga di level 5,75 persen sejak Juli.",
+      { h: "Rupiah jadi pertimbangan utama" },
+      "Gubernur BI Destry Damayanti menyatakan tekanan terhadap rupiah menjadi salah satu pertimbangan utama. Pada 17 November, rupiah tercatat di Rp18.245 per dolar AS, melemah 0,66 persen dibanding posisi akhir Oktober.",
+      "Selain BI-Rate, suku bunga Deposit Facility naik 25 basis poin menjadi 5,25 persen dan Lending Facility naik menjadi 6,75 persen.",
+      { h: "Di luar dugaan pasar" },
+      "Keputusan ini mengejutkan karena sebagian besar ekonom dan analis memperkirakan BI akan mempertahankan suku bunga. Sejumlah ekonom menilai langkah itu bersifat antisipatif terhadap kemungkinan kenaikan suku bunga bank sentral AS, The Fed, pada Desember.",
+      "BI menyatakan optimistis kenaikan ini tidak akan menggerus momentum pertumbuhan ekonomi nasional. Namun ekonom mengingatkan adanya tekanan pada margin bank dan peluang kenaikan lanjutan.",
+      { list: [
+        "BI-Rate: 6,00 persen (naik 25 bps)",
+        "Deposit Facility: 5,25 persen",
+        "Lending Facility: 6,75 persen"
+      ] },
+      "Dampak ke masyarakat: kenaikan suku bunga acuan dapat mendorong bank menaikkan bunga simpanan maupun kredit, meski penyesuaiannya tidak selalu langsung.",
+      "Sumber: Bank Indonesia, Bisnis.com, Katadata, Okezone, Republika, Fortune Indonesia. Kurs dan kebijakan bisa berubah, cek data terbaru."
+    ]
+  },
+  {
+    slug: "dua-bibit-siklon-bmkg-siaga-cuaca-ekstrem",
+    title: "Dua Bibit Siklon Muncul, BMKG Siagakan Cuaca Ekstrem di Sembilan Provinsi",
+    subtitle: "Bibit siklon terpantau di barat Bengkulu dan Selat Malaka, penerbangan diminta waspada.",
+    category: "Nasional",
+    author: "Redaksi Lynx",
+    date: "2026-11-30",
+    image: "assets/images/Nasional/cuaca-ekstrem-1.png",
+    caption: "",
+    content: [
+      "Badan Meteorologi, Klimatologi, dan Geofisika (BMKG) mendeteksi dua bibit siklon tropis sekaligus di perairan Indonesia pada awal pekan ini, Senin (30/11/2026). BMKG juga menetapkan status siaga cuaca ekstrem di sembilan provinsi.",
+      { h: "Dua sistem tekanan rendah" },
+      "Bibit Siklon Tropis 90S berada di Samudra Hindia sebelah barat Bengkulu, sedangkan Bibit Siklon Tropis 91W terpantau di Selat Malaka sebelah timur Aceh. Keduanya memicu pertemuan massa udara dan perlambatan kecepatan angin yang mendorong pertumbuhan awan hujan.",
+      { h: "Peringatan untuk penerbangan" },
+      "BMKG meminta otoritas bandara dan maskapai mewaspadai pertumbuhan awan Cumulonimbus yang berisiko mengganggu penerbangan. Wilayah yang disebut meliputi Sumatra, Jawa, Kalimantan, Sulawesi, Maluku, dan Papua. Pengguna transportasi udara diimbau memperbarui informasi dari bandara dan maskapai sebelum berangkat.",
+      "Pada hari yang sama, BMKG juga memprakirakan hujan sedang hingga lebat di sejumlah wilayah Indonesia.",
+      { list: [
+        "Pantau prakiraan cuaca resmi BMKG secara berkala.",
+        "Hindari beraktivitas di sekitar pohon besar atau tepi sungai saat hujan deras.",
+        "Penumpang pesawat sebaiknya mengecek status penerbangan sebelum ke bandara."
+      ] },
+      "Sumber: Media Indonesia, BeritaNasional.com. Daftar sembilan provinsi mengikuti rilis resmi BMKG, cek ulang sebelum menayangkan."
+    ]
+  },
+  {
+    slug: "bnpb-113-juta-orang-berpotensi-terdampak-banjir-longsor",
+    title: "BNPB: 113 Juta Orang Berpotensi Terdampak Hujan Lebat, Banjir, dan Longsor",
+    subtitle: "Sebanyak 202 kabupaten dan kota juga berpotensi mengalami tanah longsor hingga awal 2027.",
+    category: "Nasional",
+    author: "Redaksi Lynx",
+    date: "2026-11-30",
+    image: "assets/images/Nasional/banjir.png",
+    caption: "(Threads @nissabahrii)",
+    content: [
+      "Badan Nasional Penanggulangan Bencana (BNPB) mengimbau masyarakat meningkatkan kesiapsiagaan. Lembaga itu mencatat 113 juta orang berpotensi terdampak hujan lebat, banjir, dan tanah longsor, serta 202 kabupaten dan kota yang berpotensi mengalami longsor pada akhir 2026 hingga awal 2027.",
+      { h: "Ribuan kejadian sepanjang tahun" },
+      "Hingga 18 November 2026, BNPB mencatat 2.390 kejadian bencana di Indonesia sejak awal tahun. Memasuki musim hujan, ancaman banjir bandang dan longsor meningkat di sejumlah daerah.",
+      { h: "Contoh di daerah" },
+      "Di Sumatra Barat, banjir menerjang delapan kabupaten dan kota sepanjang 9-23 November. Genangan dilaporkan surut per 23 November, tetapi ancaman susulan masih ada. Peringatan dini mencatat 139 kecamatan di provinsi itu berstatus rawan bencana hidrometeorologi hingga akhir bulan, sehingga BNPB menyiapkan modifikasi cuaca.",
+      "Longsor juga menewaskan satu orang di Bali pada awal pekan lalu, dan kejadian serupa dilaporkan di Tasikmalaya, Jawa Barat. Di Banyumas, Jawa Tengah, hujan deras pada 15 November memicu 11 kejadian bencana dan menewaskan satu warga.",
+      { h: "Kenali tanda awal" },
+      "Pada 27 November, BNPB juga mengingatkan warga untuk mengenali delapan tanda awal tanah longsor dan banjir. Warga diminta segera mengungsi dan mengikuti arahan petugas jika tanda-tanda itu muncul.",
+      "Sumber: Jawa Pos, InfoPublik, Antara, Okezone, Metro TV. Jumlah korban dan wilayah terdampak dapat berubah, perbarui sebelum menayangkan."
+    ]
+  },
+
 ];

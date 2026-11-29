@@ -1,4 +1,4 @@
-/* Merender beranda & halaman kategori (index.html). Biasanya tidak perlu diedit. */
+/* Merender beranda & halaman kategori (home.html). Biasanya tidak perlu diedit. */
 
 const newsCard = (n) => `
   <a class="card" href="${articleUrl(n)}">

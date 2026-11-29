@@ -50,7 +50,7 @@ h2.big-title { font-size: 28px; margin-top: 0; }
 .logo span { background: var(--text); color: var(--bg); padding: 0 8px; }
 .logo.small { font-size: 22px; margin-bottom: 8px; }
 .today { color: var(--muted); font-size: 13px; }
-.menu { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
+.menu { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-home: 5; }
 .menu .wrap { display: flex; gap: 4px; overflow-x: auto; }
 .menu a { padding: 12px; font-weight: 600; font-size: 15px; white-space: nowrap; border-bottom: 3px solid transparent; }
 .menu a:hover, .menu a.on { border-bottom-color: var(--brand); color: var(--brand); }
