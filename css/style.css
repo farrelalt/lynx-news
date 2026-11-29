@@ -1,0 +1,108 @@
+/* ==========================================================
+   LYNX NEWS — STYLE
+   Ganti warna utama lewat variabel --brand di bagian 1.
+   Daftar isi:
+   1. Variabel warna   4. Beranda       7. Footer
+   2. Dasar            5. Kartu berita  8. Responsif
+   3. Header & menu    6. Halaman berita
+   ========================================================== */
+
+/* 1. VARIABEL WARNA ---------------------------------------- */
+:root {
+  --bg: #ffffff;
+  --surface: #f5f2fa;
+  --text: #16121f;
+  --muted: #6b6478;
+  --line: #e2dcee;
+  --brand: #5b21b6;       /* ungu utama */
+  --brand-ink: #ffffff;   /* teks di atas ungu */
+  --accent: #7c3aed;
+}
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --bg: #120e1c; --surface: #1c1630; --text: #f1edf9;
+    --muted: #a79fb8; --line: #2f2745; --brand: #8b5cf6; --accent: #a78bfa;
+  }
+}
+
+/* 2. DASAR ------------------------------------------------- */
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--text); font: 16px/1.55 system-ui, -apple-system, "Segoe UI", Roboto, Arial, sans-serif; }
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+.wrap { max-width: 1100px; margin: 0 auto; padding: 0 16px; }
+main.wrap { padding-top: 24px; padding-bottom: 48px; min-height: 60vh; }
+.tag { color: var(--brand); font-weight: 700; font-size: 12px; text-transform: uppercase; letter-spacing: .5px; margin-top: 10px; }
+.meta { color: var(--muted); font-size: 13px; }
+h2.sec { font-size: 20px; margin: 32px 0 12px; padding-top: 8px; border-top: 4px solid var(--brand); }
+h2.big-title { font-size: 28px; margin-top: 0; }
+
+/* Gambar: otomatis ungu jika foto kosong / tidak ditemukan */
+.cover { aspect-ratio: 16 / 9; width: 100%; overflow: hidden; background: linear-gradient(135deg, var(--brand), var(--accent)); }
+.cover img { width: 100%; height: 100%; object-fit: cover; }
+
+/* 3. HEADER & MENU ----------------------------------------- */
+.top { border-bottom: 1px solid var(--line); }
+.top-in { display: flex; align-items: center; justify-content: space-between; height: 64px; }
+.logo { display: flex; gap: 4px; font-weight: 800; font-size: 26px; letter-spacing: -.5px; }
+.logo b { background: var(--brand); color: var(--brand-ink); padding: 0 8px; }
+.logo span { background: var(--text); color: var(--bg); padding: 0 8px; }
+.logo.small { font-size: 22px; margin-bottom: 8px; }
+.today { color: var(--muted); font-size: 13px; }
+.menu { border-bottom: 1px solid var(--line); position: sticky; top: 0; background: var(--bg); z-index: 5; }
+.menu .wrap { display: flex; gap: 4px; overflow-x: auto; }
+.menu a { padding: 12px; font-weight: 600; font-size: 15px; white-space: nowrap; border-bottom: 3px solid transparent; }
+.menu a:hover, .menu a.on { border-bottom-color: var(--brand); color: var(--brand); }
+
+/* 4. BERANDA ----------------------------------------------- */
+.hero { display: grid; grid-template-columns: 2fr 1fr; gap: 24px; }
+.big h1 { font-size: 32px; line-height: 1.2; margin: 6px 0; }
+.big p { color: var(--muted); margin: 0 0 6px; }
+.side { display: flex; flex-direction: column; gap: 16px; }
+.item { padding-bottom: 16px; border-bottom: 1px solid var(--line); }
+.item h3 { margin: 4px 0; font-size: 18px; line-height: 1.3; }
+.two { display: grid; grid-template-columns: 2fr 1fr; gap: 32px; }
+.pop { counter-reset: n; background: var(--surface); padding: 16px; align-self: start; }
+.pop h4 { margin: 0 0 8px; font-size: 18px; }
+.pop a { display: flex; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); font-weight: 600; line-height: 1.3; }
+.pop a::before { counter-increment: n; content: counter(n); color: var(--brand); font-size: 26px; font-weight: 800; line-height: 1; }
+
+/* 5. KARTU BERITA ------------------------------------------ */
+.grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 24px; }
+.grid-2 { grid-template-columns: repeat(2, 1fr); }
+.card h3 { font-size: 18px; line-height: 1.3; margin: 6px 0 4px; }
+.card p { color: var(--muted); margin: 0 0 6px; font-size: 14px; }
+.card:hover h3, .item:hover h3, .big:hover h1 { color: var(--brand); }
+
+/* 6. HALAMAN BERITA ---------------------------------------- */
+.art { max-width: 720px; margin: 0 auto; }
+.art h1 { font-size: 38px; line-height: 1.15; margin: 8px 0; }
+.art .sub { font-size: 20px; color: var(--muted); margin: 0 0 12px; }
+.art figure { margin: 20px 0; }
+.art figcaption { font-size: 13px; color: var(--muted); padding-top: 6px; }
+.art .body p, .art .body li { font-size: 18px; line-height: 1.75; }
+.art .body p { margin: 0 0 18px; }
+.art .body h2 { font-size: 24px; margin: 28px 0 10px; }
+.art blockquote { margin: 24px 0; padding: 4px 0 4px 18px; border-left: 4px solid var(--brand); font-size: 22px; font-weight: 600; line-height: 1.4; }
+.back { display: inline-block; margin-bottom: 16px; color: var(--brand); font-weight: 600; }
+.notfound { text-align: center; padding: 64px 0; }
+.notfound a { color: var(--brand); font-weight: 600; }
+
+/* 7. FOOTER ------------------------------------------------ */
+footer { background: var(--surface); border-top: 4px solid var(--brand); font-size: 14px; }
+.foot { padding-top: 32px; padding-bottom: 24px; }
+.foot-cols { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 24px; }
+.foot p { color: var(--muted); max-width: 340px; margin: 0; }
+.foot h5 { margin: 0 0 8px; font-size: 14px; }
+.foot-cols a { display: block; color: var(--muted); padding: 2px 0; }
+.foot-cols a:hover { color: var(--brand); }
+.copy { margin-top: 24px; padding-top: 16px; border-top: 1px solid var(--line); color: var(--muted); }
+
+/* 8. RESPONSIF --------------------------------------------- */
+@media (max-width: 760px) {
+  .hero, .two, .grid, .grid-2, .foot-cols { grid-template-columns: 1fr; }
+  .big h1 { font-size: 26px; }
+  .art h1 { font-size: 28px; }
+  .today { display: none; }
+}
