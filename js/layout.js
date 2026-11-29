@@ -5,7 +5,7 @@ const $ = (id) => document.getElementById(id);
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
 const formatDate = (d) => new Date(d + "T00:00:00").toLocaleDateString("id-ID", { day: "numeric", month: "long", year: "numeric" });
 const articleUrl = (n) => `article.html?p=${n.slug}`;
-const categoryUrl = (c) => `home.html?k=${encodeURIComponent(c)}`;
+const categoryUrl = (c) => `index.html?k=${encodeURIComponent(c)}`;
 
 /* Gambar dengan latar ungu otomatis jika file tidak ada */
 const noImg = "this.parentNode.classList.add('no-img');this.remove()";
@@ -20,11 +20,11 @@ function renderLayout(activeCategory = "") {
 
   $("header").innerHTML = `
     <div class="top"><div class="wrap top-in">
-      <a class="logo" href="home.html">${logo}</a>
+      <a class="logo" href="index.html">${logo}</a>
       <div class="today">${new Date().toLocaleDateString("id-ID", { weekday: "long", day: "numeric", month: "long", year: "numeric" })}</div>
     </div></div>
     <nav class="menu"><div class="wrap">
-      <a href="home.html" class="${activeCategory ? "" : "on"}">Beranda</a>${menu}
+      <a href="index.html" class="${activeCategory ? "" : "on"}">Beranda</a>${menu}
     </div></nav>`;
 
   $("footer").innerHTML = `

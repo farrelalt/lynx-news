@@ -1,4 +1,4 @@
-/* Merender beranda & halaman kategori (home.html). Biasanya tidak perlu diedit. */
+/* Merender beranda & halaman kategori (index.html). Biasanya tidak perlu diedit. */
 
 const newsCard = (n) => `
   <a class="card" href="${articleUrl(n)}">
@@ -9,7 +9,7 @@ const newsCard = (n) => `
     <div class="meta">${formatDate(n.date)}</div>
   </a>`;
 
-function renderHome() {
+function renderindex() {
   const [top, ...rest] = NEWS;
   const side = rest.slice(0, 3);
   const more = rest.slice(3);
@@ -52,5 +52,5 @@ function renderCategory(name) {
 const k = new URLSearchParams(location.search).get("k");
 const valid = SITE.categories.includes(k) ? k : "";
 renderLayout(valid);
-$("app").innerHTML = valid ? renderCategory(valid) : renderHome();
+$("app").innerHTML = valid ? renderCategory(valid) : renderindex();
 if (valid) document.title = `${valid} — Lynx News`;

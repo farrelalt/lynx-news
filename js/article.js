@@ -20,13 +20,13 @@ const n = NEWS.find((x) => x.slug === slug);
 renderLayout(n ? n.category : "");
 
 if (!n) {
-  $("app").innerHTML = `<p class="notfound">Berita tidak ditemukan. <a href="home.html">Kembali ke beranda</a></p>`;
+  $("app").innerHTML = `<p class="notfound">Berita tidak ditemukan. <a href="index.html">Kembali ke beranda</a></p>`;
 } else {
   document.title = `${n.title} — Lynx News`;
   const related = NEWS.filter((x) => x.category === n.category && x.slug !== n.slug).slice(0, 3);
   $("app").innerHTML = `
     <article class="art">
-      <a class="back" href="home.html">← Kembali</a>
+      <a class="back" href="index.html">← Kembali</a>
       <div class="tag">${esc(n.category)}</div>
       <h1>${esc(n.title)}</h1>
       <p class="sub">${esc(n.subtitle)}</p>
