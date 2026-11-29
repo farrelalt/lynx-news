@@ -27,7 +27,8 @@ const SITE = {
         { list: ["Poin 1", "Poin 2"] }
    ---------------------------------------------------------- */
 const NEWS = [
-    {
+/* 1 */
+  {
     slug: "gta-vi-pecahkan-rekor-penjualan",
     title: "GTA VI Pecahkan Rekor: 32 Juta Kopi Terjual dalam Hitungan Hari",
     subtitle: "Take-Two menyebut pendapatan awal game Rockstar ini melampaui $3,79 miliar.",
@@ -37,14 +38,28 @@ const NEWS = [
     image: "assets/images/gtavi.jpg",
     caption: "Artwork resmi Grand Theft Auto VI. Foto: Rockstar Games.",
     content: [
-      "Grand Theft Auto VI resmi menjadi salah satu peluncuran hiburan tersukses. Take-Two Interactive mengumumkan game itu terjual lebih dari 32 juta kopi hanya beberapa hari setelah rilis pada 19 November 2026.",
-      { h: "Pendapatan miliaran dolar" },
-      "Menurut Take-Two, pendapatan dari pre-order dan penjualan hari-hari awal melampaui $3,79 miliar. Angka ini melewati perkiraan banyak analis sebelum rilis.",
-      { h: "Hanya di konsol" },
-      "GTA VI tersedia di PS5 dan Xbox Series X|S. Rockstar belum mengumumkan versi PC resmi.",
-      "Sumber: Variety, KitGuru. Periksa ulang angka terbaru sebelum menayangkan."
+      "Grand Theft Auto VI resmi mencatatkan pencapaian penjualan yang luar biasa sejak peluncurannya. Game terbaru besutan Rockstar Games tersebut dilaporkan berhasil terjual lebih dari 32 juta kopi hanya dalam hitungan hari setelah dirilis pada 19 November 2026. Pencapaian ini semakin memperkuat posisi GTA VI sebagai salah satu peluncuran terbesar dalam industri hiburan, sekaligus menunjukkan tingginya antusiasme pemain terhadap seri Grand Theft Auto.",
+
+      { h: "Pendapatan Miliaran Dolar" },
+
+      "Kesuksesan GTA VI tidak hanya terlihat dari jumlah kopi yang terjual, tetapi juga dari pendapatan yang berhasil diperoleh. Take-Two Interactive, selaku perusahaan induk Rockstar Games, menyebut bahwa pendapatan dari pemesanan awal (pre-order) dan penjualan pada hari-hari pertama peluncuran telah melampaui angka $3,79 miliar.",
+
+      "Angka tersebut menjadi pencapaian yang sangat besar, bahkan melampaui berbagai perkiraan analis industri sebelum game ini resmi dirilis. Antusiasme terhadap GTA VI memang sudah terlihat sejak pengumuman pertamanya. Penantian panjang penggemar, perkembangan teknologi grafis, serta berbagai peningkatan yang dijanjikan Rockstar menjadi sejumlah faktor yang membuat game ini mendapat perhatian luas.",
+
+      "Jika angka tersebut dapat dikonfirmasi, GTA VI berpotensi menjadi salah satu fenomena komersial terbesar dalam sejarah industri video game. Pencapaian ini juga memperlihatkan bahwa waralaba Grand Theft Auto masih memiliki daya tarik yang sangat kuat, meskipun sudah bertahun-tahun sejak peluncuran seri utamanya terdahulu.",
+
+      { h: "Saat Ini Hanya Tersedia di Konsol" },
+
+      "Di tengah tingginya permintaan pemain, GTA VI untuk saat ini tersedia di PlayStation 5 dan Xbox Series X|S. Rockstar Games belum mengumumkan tanggal maupun jadwal resmi peluncuran versi PC. Kondisi ini membuat pemain PC masih harus menunggu informasi lebih lanjut dari pengembang.",
+
+      "Strategi peluncuran tersebut bukan hal baru bagi Rockstar. Pada beberapa seri sebelumnya, versi PC juga dirilis setelah versi konsol lebih dahulu tersedia. Oleh karena itu, kemungkinan hadirnya GTA VI di PC masih menjadi salah satu hal yang dinantikan oleh komunitas pemain.",
+
+      "Sementara itu, para pemain konsol sudah dapat menikmati petualangan terbaru di dunia Grand Theft Auto. Dengan pencapaian penjualan yang begitu besar sejak awal peluncuran, GTA VI menjadi salah satu rilisan yang paling banyak diperbincangkan dalam industri game.",
+
+      "Sumber: Variety, KitGuru. Angka penjualan dan pendapatan perlu diverifikasi kembali melalui laporan resmi Take-Two Interactive sebelum publikasi."
     ]
-  },
+},
+/* 2 */
     {
     slug: "marquez-pensiun-finis-kedua-valencia",
     title: "Marc Marquez Pensiun, Tutup Karier MotoGP dengan Finis Kedua di Valencia",
@@ -63,6 +78,7 @@ const NEWS = [
       "Sumber: Crash.net, MotoGP.com, Motorsport.com. Periksa ulang sebelum menayangkan."
     ]
   },
+/* 3 */
   {
     slug: "rupiah-menguat-tipis-jumat-tekanan-masih-ada",
     title: "Rupiah Ditutup Menguat Tipis ke Rp18.330, Tekanan Belum Sepenuhnya Reda",
@@ -82,6 +98,7 @@ const NEWS = [
       "Sumber: Kontan, ANTARA, Journalarta. Periksa kurs terbaru sebelum menayangkan."
     ]
   },
+/* 4 */
     {
     slug: "openai-dikabarkan-siapkan-smartphone-foxconn",
     title: "OpenAI Dikabarkan Siapkan Smartphone Pertama, Foxconn Disebut Jadi Perakit",
@@ -100,6 +117,7 @@ const NEWS = [
       "Sumber: Digital Trends, TechRepublic, Android Headlines. Ini kabar dari laporan rantai pasok, bukan pengumuman resmi."
     ]
   },
+/* 5 */
     {
     slug: "mpr-pilih-wapres-pengganti-gibran-11-desember",
     title: "MPR Jadwalkan Pemilihan Wapres Pengganti Gibran pada 11 Desember",
