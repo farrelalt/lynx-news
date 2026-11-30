@@ -29,7 +29,30 @@ const SITE = {
 const NEWS = [
 
 /* BERITA TERBARU — 30 NOVEMBER 2026 */
-
+{
+  slug: "cristiano-ronaldo-cristiano-jr-latihan-bersama-al-nassr",
+  title: "Momen Bersejarah! Cristiano Ronaldo dan Cristiano Jr. Akhirnya Latihan Bersama di Al-Nassr",
+  subtitle: "Cristiano Jr. mendapat kesempatan berlatih bersama skuad utama Al-Nassr. Momen ini semakin mendekatkan impian Ronaldo untuk bermain satu tim dengan putranya.",
+  category: "Olahraga",
+  author: "Tim Olahraga",
+  date: "2026-11-30",
+  image: "assets/images/olahraga/cr71.png",
+  caption: "Cristiano Ronaldo Jr. mengikuti sesi latihan bersama tim utama Al-Nassr. Foto: Al-Nassr.",
+  content: [
+    "Momen spesial terjadi di lingkungan klub Al-Nassr pada Senin (30/11/2026). Cristiano Ronaldo akhirnya berkesempatan menjalani sesi latihan bersama putra sulungnya, Cristiano Ronaldo Jr., yang mendapat panggilan untuk bergabung dengan skuad utama klub asal Arab Saudi tersebut.",
+    "Kabar ini pertama kali ramai diperbincangkan setelah jurnalis transfer ternama Fabrizio Romano mengunggah informasi melalui akun media sosialnya. Romano mengonfirmasi bahwa Cristiano Jr. telah menyelesaikan sesi latihan pertamanya bersama tim utama Al-Nassr pada pagi hari waktu setempat. Ia juga menyebut bahwa pelatih Ange Postecoglou ingin memberikan kesempatan kepada pemain muda untuk berintegrasi dengan skuad senior.",
+    { h: "Langkah Baru dalam Perjalanan Cristiano Jr." },
+    "Cristiano Jr. yang lahir pada 17 Juni 2010 telah menghabiskan beberapa tahun terakhir dalam lingkungan akademi Al-Nassr sejak kepindahan ayahnya ke Arab Saudi pada 2023. Pemain muda tersebut terus menjalani perkembangan melalui kompetisi kelompok umur dan mendapatkan pengalaman bersama tim nasional kelompok usia Portugal.",
+    "Kesempatan berlatih bersama tim utama menjadi perkembangan penting dalam perjalanan kariernya. Ia kini dapat merasakan langsung intensitas latihan bersama pemain senior, termasuk ayahnya sendiri yang telah memiliki pengalaman panjang di level tertinggi sepak bola dunia.",
+    "Pemanggilan pemain akademi untuk mengikuti latihan tim utama juga merupakan bagian dari proses pengembangan pemain muda. Namun, kesempatan tersebut tidak otomatis berarti seorang pemain akan langsung mendapatkan tempat dalam pertandingan resmi.",
+    { h: "Impian Ronaldo Bermain Bersama Putranya" },
+    "Salah satu hal yang membuat kabar ini menarik perhatian penggemar sepak bola adalah impian Cristiano Ronaldo untuk suatu hari bermain bersama putranya dalam satu pertandingan profesional. Ronaldo sebelumnya pernah mengungkapkan keinginannya tersebut, meskipun ia tidak menjadikannya sebagai sesuatu yang harus terjadi.",
+    "Bagi Ronaldo, perkembangan dan kebahagiaan putranya tetap menjadi hal utama. Kesempatan berlatih bersama di klub yang sama menjadi pengalaman tersendiri bagi keduanya, terlebih setelah perjalanan panjang Ronaldo membangun karier sepak bola hingga mencapai usia 41 tahun.",
+    "Meski demikian, belum ada kepastian bahwa keduanya akan langsung tampil bersama dalam pertandingan resmi Al-Nassr. Cristiano Jr. masih harus menjalani proses pengembangan dan membuktikan kemampuannya untuk bersaing di level senior.",
+    "Jika kesempatan tersebut benar-benar terwujud, Ronaldo dan Cristiano Jr. berpeluang menciptakan salah satu momen paling menarik dalam sejarah sepak bola modern: seorang ayah dan anak yang bermain bersama dalam satu tim profesional.",
+    "Sumber: Fabrizio Romano, Yahoo Sports, Sky Sport."
+  ]
+},
 /* 1. BARCELONA */
 {
   slug: "barcelona-hancurkan-deportivo-raphinha-hattrick",
@@ -50,7 +73,28 @@ const NEWS = [
     "Sumber: Reuters, FC Barcelona, LaLiga."
   ]
 },
-
+{
+  slug: "mbappe-terima-trofi-pichichi-2025-2026",
+  title: "Mbappé Terima Trofi Pichichi 2025/2026, Dua Musim Beruntun Jadi Top Skor LaLiga",
+  subtitle: "Penyerang Real Madrid tersebut kembali mendapatkan penghargaan pencetak gol terbanyak LaLiga setelah mengakhiri musim dengan koleksi 25 gol.",
+  category: "Olahraga",
+  author: "Tim Olahraga",
+  date: "2026-11-30",
+  image: "assets/images/olahraga/mbappe1.png",
+  caption: "Kylian Mbappé menerima penghargaan Pichichi sebagai pencetak gol terbanyak LaLiga 2025/2026. Foto: Real Madrid.",
+  content: [
+    "Kylian Mbappé kembali mendapatkan pengakuan atas performanya di kompetisi sepak bola Spanyol. Penyerang Real Madrid tersebut menerima Trofi Pichichi 2025/2026 dalam acara penghargaan sepak bola Spanyol yang berlangsung di Barcelona pada Senin (30/11/2026). Penghargaan tersebut diberikan kepada pemain yang berhasil mencatatkan jumlah gol terbanyak di kompetisi LaLiga selama satu musim.",
+    "Penghargaan ini menjadi pencapaian istimewa bagi Mbappé karena berhasil mempertahankan statusnya sebagai pencetak gol terbanyak LaLiga selama dua musim berturut-turut. Pada musim 2025/2026, pemain asal Prancis tersebut mengakhiri kompetisi dengan torehan 25 gol dari 31 pertandingan.",
+    { h: "Unggul dari Para Pesaing di LaLiga" },
+    "Mbappé berhasil mengungguli Vedat Muriqi dari Mallorca yang mencatatkan 23 gol. Sementara itu, Ante Budimir menempati posisi berikutnya dengan koleksi 17 gol. Perolehan tersebut menunjukkan konsistensi Mbappé dalam menjaga produktivitasnya sepanjang kompetisi.",
+    "Catatan 25 gol tersebut juga memperlihatkan kontribusinya sebagai salah satu pemain paling produktif di lini serang Real Madrid. Meskipun perjalanan klub pada musim tersebut tidak sepenuhnya berjalan sesuai harapan, performa individu Mbappé tetap menjadi salah satu pencapaian penting.",
+    { h: "Menyamai Catatan Legenda Real Madrid" },
+    "Keberhasilan meraih Pichichi untuk kedua kalinya secara beruntun membuat Mbappé masuk dalam kelompok pemain Real Madrid yang pernah mencapai pencapaian serupa. Sebelumnya, nama-nama besar seperti Alfredo Di Stéfano, Ferenc Puskás, Amancio, Hugo Sánchez, dan Cristiano Ronaldo juga pernah mencatatkan prestasi tersebut.",
+    "Dalam dua musim bersama Real Madrid, Mbappé telah mencetak 56 gol dari 65 pertandingan LaLiga. Statistik ini memperlihatkan bagaimana kontribusinya terus menjadi bagian penting dari kekuatan serangan Los Blancos.",
+    "Penghargaan Pichichi 2025/2026 sekaligus menjadi motivasi bagi Mbappé untuk mempertahankan performanya pada musim berikutnya. Kini, perhatian akan tertuju pada kemampuannya untuk kembali bersaing dalam perebutan gelar pencetak gol terbanyak LaLiga.",
+    "Sumber: Real Madrid, Grada3, Europa Press."
+  ]
+},
 /* 2. SIDANG ETIK LISTYO SIGIT */
 {
   slug: "listyo-sigit-absen-sidang-etik-delapan-saksi",
