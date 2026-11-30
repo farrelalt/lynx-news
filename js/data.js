@@ -27,7 +27,230 @@ const SITE = {
         { list: ["Poin 1", "Poin 2"] }
    ---------------------------------------------------------- */
 const NEWS = [
-/* 1 */
+
+/* BERITA TERBARU — 30 NOVEMBER 2026 */
+
+/* 1. BARCELONA */
+{
+  slug: "barcelona-hancurkan-deportivo-raphinha-hattrick",
+  title: "Barcelona Hancurkan Deportivo 5-1, Raphinha Cetak Hattrick",
+  subtitle: "Kemenangan besar membawa Barcelona unggul lima poin di puncak klasemen LaLiga.",
+  category: "Olahraga",
+  author: "Tim Olahraga",
+  date: "2026-11-30",
+  image: "assets/images/olahraga/barcelona1.png",
+  caption: "Raphinha merayakan gol bersama rekan setimnya. Foto: FC Barcelona.",
+  content: [
+    "FC Barcelona meraih kemenangan meyakinkan saat bertandang ke markas Deportivo La Coruña dalam lanjutan LaLiga, Minggu (29/11/2026). Bermain di Stadion ABANCA-Riazor, Barcelona berhasil membawa pulang tiga poin setelah mengalahkan tuan rumah dengan skor telak 5-1.",
+    { h: "Raphinha Jadi Bintang Pertandingan" },
+    "Lamine Yamal membuka keunggulan Barcelona pada menit kedua sebelum Deportivo menyamakan kedudukan melalui Pierre-Emerick Aubameyang pada menit kesembilan. Dani Olmo kemudian mengembalikan keunggulan Barcelona sebelum babak pertama berakhir.",
+    "Memasuki babak kedua, Raphinha mengambil alih perhatian dengan mencetak tiga gol pada menit ke-50, 83, dan 90+1. Penampilan tersebut membuat pemain asal Brasil itu menjadi pemain paling menonjol dalam pertandingan.",
+    { h: "Barcelona Makin Kokoh di Puncak" },
+    "Tambahan tiga poin membuat Barcelona mengoleksi 39 poin dan unggul lima angka dari Atletico Madrid yang berada di posisi kedua. Kemenangan ini menjadi modal penting menjelang pertemuan mereka dengan Atletico pada pertandingan berikutnya.",
+    "Sumber: Reuters, FC Barcelona, LaLiga."
+  ]
+},
+
+/* 2. SIDANG ETIK LISTYO SIGIT */
+{
+  slug: "listyo-sigit-absen-sidang-etik-delapan-saksi",
+  title: "Listyo Sigit Kembali Absen, Sidang Etik Polri Hadirkan Delapan Saksi",
+  subtitle: "Sidang Komisi Kode Etik Polri tetap berlangsung meski mantan Kapolri tidak menghadiri pemeriksaan.",
+  category: "Nasional",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/Nasional/sigit1.jpg",
+  caption: "Sidang Komisi Kode Etik Polri. Foto: Antara/Asprilla Dwi Adha)",
+  content: [
+    "Mantan Kapolri Jenderal Listyo Sigit Prabowo kembali tidak menghadiri sidang Komisi Kode Etik Profesi Polri (KKEP) yang dijadwalkan berlangsung pada Senin (30/11/2026). Meski demikian, proses persidangan tetap dilanjutkan dengan agenda pemeriksaan sejumlah saksi.",
+    { h: "Delapan Personel Polri Dihadirkan" },
+    "Karo Penmas Divisi Humas Polri Brigjen Trunoyudo Wisnu Andiko menyampaikan bahwa terdapat delapan personel kepolisian yang dijadwalkan memberikan keterangan. Mereka masing-masing disebut dengan inisial SU, PG, J, M, EHS, AS, AP, dan FSN.",
+    "Pemeriksaan tersebut merupakan bagian dari proses sidang etik yang berkaitan dengan dugaan penyadapan ilegal terhadap Presiden Prabowo Subianto. Listyo sebelumnya juga tidak menghadiri sidang pertama yang dijadwalkan pada 26 November.",
+    { h: "Sidang Tetap Berjalan Tanpa Kehadiran" },
+    "Polri menyatakan mekanisme persidangan dapat dilanjutkan secara in absentia setelah pemanggilan dilakukan sesuai ketentuan. Pemeriksaan saksi menjadi salah satu tahapan yang tetap dijalankan dalam proses tersebut.",
+    "Hingga berita ini disusun, perkembangan mengenai hasil pemeriksaan dan putusan majelis etik masih menunggu keterangan resmi dari Polri.",
+    "Sumber: Okezone, Metro TV, Liputan6, Bisnis.com."
+  ]
+},
+
+/* 3. KASUS PERUNDUNGAN MALANG */
+{
+  slug: "empat-tersangka-perundungan-siswi-malang-dikeluarkan",
+  title: "Empat Tersangka Perundungan Siswi Malang Resmi Dikeluarkan dari Sekolah",
+  subtitle: "Wakil Gubernur Jawa Timur memastikan keempat tersangka tidak lagi mengikuti kegiatan belajar maupun ujian.",
+  category: "Nasional",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/Nasional/bully1.jpg",
+  caption: "SMAN 7 Kota Malang, lokasi sekolah korban. Foto: X (@myshawti)",
+  content: [
+    "Kasus perundungan yang menewaskan Silva Nur Intania Putri (17), siswi SMAN 7 Kota Malang, kembali menjadi perhatian publik. Perkembangan terbaru menunjukkan bahwa empat anak yang berhadapan dengan hukum (ABH) dan telah ditetapkan sebagai tersangka tidak lagi berstatus sebagai siswa di sekolah masing-masing.",
+    { h: "Dipastikan Tidak Mengikuti Ujian" },
+    "Wakil Gubernur Jawa Timur Emil Elestianto Dardak memastikan keputusan tersebut telah ditetapkan oleh masing-masing sekolah. Keempat tersangka juga tidak diperbolehkan mengikuti kegiatan belajar mengajar maupun ujian sekolah.",
+    "Keempat tersangka diketahui berasal dari sekolah yang berbeda di Kota Malang. Mereka masing-masing berinisial CAN (16), SP (16), IDH (17), dan WRLI (16).",
+    { h: "Kasus Masih Menjadi Sorotan" },
+    "Keputusan sekolah tersebut menjadi salah satu perkembangan penting setelah kasus yang menimpa Silva memicu perhatian masyarakat terhadap perlindungan anak dan penanganan kekerasan di lingkungan pendidikan.",
+    "Publik juga menyoroti pentingnya pengawasan sekolah serta penegakan aturan agar kejadian serupa tidak kembali terulang.",
+    "Sumber: TVOne, Media Indonesia, Kumparan."
+  ]
+},
+
+/* 4. BANJIR PEKANBARU */
+{
+  slug: "banjir-pekanbaru-rendam-sekolah-dan-permukiman",
+  title: "Hujan Deras Rendam Pekanbaru, Sekolah hingga Permukiman Terdampak",
+  subtitle: "Sejumlah kawasan terendam banjir setelah hujan deras mengguyur Kota Pekanbaru sejak Minggu malam.",
+  category: "Nasional",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/Nasional/banjir1.jpg",
+  caption: "Banjir merendam kawasan permukiman di Pekanbaru. Foto: JPNN.",
+  content: [
+    "Hujan deras yang mengguyur Kota Pekanbaru, Riau, sejak Minggu (29/11) malam hingga Senin (30/11/2026) dini hari menyebabkan sejumlah kawasan terendam banjir. Genangan air dilaporkan mengganggu aktivitas masyarakat, mulai dari permukiman hingga fasilitas pendidikan.",
+    { h: "Sekolah Ikut Terendam" },
+    "Salah satu lokasi yang terdampak adalah SD Negeri 189 di Jalan Cipta Karya, Pekanbaru. Air dilaporkan mencapai ketinggian dada orang dewasa sehingga mengganggu aktivitas sekolah dan membuat kegiatan belajar harus diliburkan.",
+    "Selain sekolah, sejumlah rumah warga juga terendam. Masyarakat terpaksa mengamankan barang-barang berharga untuk menghindari kerusakan akibat air yang masuk ke dalam rumah.",
+    { h: "Sejumlah Jalan Tergenang" },
+    "Banjir juga dilaporkan terjadi di Jalan HR Soebrantas, Jalan Sudirman ujung, Jalan Ahmad Dahlan, Jalan Nenas, dan Jalan Nuri. Kondisi tersebut menyebabkan arus lalu lintas di beberapa titik terganggu.",
+    "Pemerintah daerah mengimbau masyarakat tetap waspada terhadap potensi hujan lanjutan dan menghindari jalur yang masih tergenang.",
+    "Sumber: DetikSumut, Media Center Riau, Media Indonesia."
+  ]
+},
+
+/* 5. STATUS SIAGA RIAU */
+{
+  slug: "riau-siaga-darurat-bencana-67-hari",
+  title: "Riau Tetapkan Status Siaga Darurat Bencana Selama 67 Hari",
+  subtitle: "Pemerintah daerah meningkatkan kesiapsiagaan menghadapi banjir, longsor, dan bencana hidrometeorologi.",
+  category: "Nasional",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/Nasional/hujan.png",
+  caption: "Petugas mengatur lalu lintas di kawasan banjir Pekanbaru. Foto: Ilustrasi.",
+  content: [
+    "Pemerintah Provinsi Riau menetapkan status Siaga Darurat Penanggulangan Bencana Hidrometeorologi Basah selama 67 hari, terhitung mulai 26 November 2026 hingga 31 Januari 2027. Kebijakan tersebut dilakukan sebagai langkah antisipasi menghadapi meningkatnya potensi bencana selama musim hujan.",
+    { h: "Banjir dan Longsor Jadi Ancaman" },
+    "Kepala BPBD dan Pemadam Kebakaran Riau Edy Afrizal menjelaskan bahwa status siaga tersebut mencakup berbagai potensi bencana, termasuk banjir, tanah longsor, dan pergerakan tanah.",
+    "Sejumlah wilayah di Riau juga telah dilaporkan mengalami banjir, antara lain Indragiri Hilir, Indragiri Hulu, Kuantan Singingi, Rokan Hulu, Kota Dumai, dan Pekanbaru.",
+    { h: "Upaya Antisipasi Pemerintah" },
+    "Penetapan status tersebut tertuang dalam Keputusan Gubernur Riau Nomor 865/XI/2026. Pemerintah daerah diharapkan dapat meningkatkan koordinasi, kesiapan personel, serta penanganan darurat apabila terjadi bencana.",
+    "Masyarakat yang tinggal di wilayah rawan banjir dan longsor juga diminta memperhatikan informasi cuaca serta mengikuti arahan petugas setempat.",
+    "Sumber: ANTARA, Pemerintah Provinsi Riau."
+  ]
+},
+
+/* 6. TARGET PLTN INDONESIA */
+{
+  slug: "indonesia-targetkan-pltn-modular-2032",
+  title: "Indonesia Targetkan PLTN Modular Beroperasi Mulai 2032",
+  subtitle: "Bangka Belitung dan Kalimantan Barat menjadi kandidat lokasi utama pembangunan pembangkit listrik tenaga nuklir.",
+  category: "Nasional",
+  author: "Tim Teknologi",
+  date: "2026-11-30",
+  image: "assets/images/Nasional/pltn.png",
+  caption: "Foto: Liputan6.com/Christian",
+  content: [
+    "Indonesia mulai mempersiapkan rencana pengembangan pembangkit listrik tenaga nuklir (PLTN) modular dengan target pembangunan awal pada 2032. Program ini menjadi salah satu langkah pemerintah dalam mengembangkan sumber energi alternatif untuk mendukung kebutuhan listrik nasional.",
+    { h: "Kapasitas Awal 500 Megawatt" },
+    "Wakil Ketua MPR RI Eddy Soeparno menyampaikan bahwa tahap awal PLTN modular ditargetkan memiliki kapasitas sebesar 500 megawatt (MW). Kapasitas tersebut direncanakan terbagi menjadi dua unit pembangkit dengan masing-masing kapasitas 250 MW.",
+    "Dari sejumlah lokasi potensial yang telah diidentifikasi, Bangka Belitung dan Kalimantan Barat disebut menjadi dua kandidat lokasi utama berdasarkan kajian sementara.",
+    { h: "Target Jangka Panjang hingga 2040" },
+    "Pemerintah juga memiliki target untuk meningkatkan kapasitas pembangkit listrik tenaga nuklir hingga mencapai 7 gigawatt pada 2040. Untuk merealisasikan rencana tersebut, sejumlah persiapan masih diperlukan, mulai dari kelembagaan, pengembangan sumber daya manusia, hingga penguasaan teknologi.",
+    "Rencana ini masih berada dalam tahap persiapan dan kajian. Keputusan mengenai lokasi serta pembangunan akhir tetap bergantung pada proses perencanaan dan persetujuan pemerintah.",
+    "Sumber: Liputan6."
+  ]
+},
+
+/* 7. RUPIAH MELEMAH */
+{
+  slug: "rupiah-melemah-rp18360-per-dolar-30-november",
+  title: "Rupiah Kembali Melemah ke Rp18.360 per Dolar AS",
+  subtitle: "Ekspektasi kenaikan suku bunga The Fed menjadi salah satu faktor yang menekan nilai tukar rupiah.",
+  category: "Ekonomi",
+  author: "Tim Ekonomi",
+  date: "2026-11-30",
+  image: "assets/images/ekonomi/rupiah.png",
+  caption: "Ilustrasi nilai tukar rupiah terhadap dolar AS.",
+  content: [
+    "Nilai tukar rupiah kembali mengalami tekanan pada pembukaan perdagangan Senin (30/11/2026). Mata uang Garuda tercatat melemah 30 poin atau sekitar 0,16 persen ke level Rp18.360 per dolar Amerika Serikat dibandingkan penutupan perdagangan sebelumnya di Rp18.330.",
+    { h: "Sentimen The Fed Tekan Rupiah" },
+    "Analis Doo Financial Futures Lukman Leong menyebut pelemahan rupiah berkaitan dengan meningkatnya ekspektasi pasar terhadap kemungkinan kenaikan suku bunga bank sentral Amerika Serikat atau Federal Reserve (The Fed).",
+    "Penguatan indeks dolar AS dan imbal hasil obligasi pemerintah Amerika Serikat juga menjadi faktor yang diperhatikan pelaku pasar.",
+    { h: "Investor Menanti Data Ekonomi" },
+    "Selain perkembangan ekonomi global, pelaku pasar juga mencermati sejumlah data ekonomi domestik yang akan dirilis pada awal Desember, termasuk data inflasi dan perdagangan Indonesia.",
+    "Pergerakan rupiah selanjutnya masih dipengaruhi oleh perkembangan kebijakan moneter global dan kondisi ekonomi dalam negeri.",
+    "Sumber: ANTARA, Media Indonesia, Liputan6."
+  ]
+},
+
+/* 8. KIM JONG UN KE CHINA */
+{
+  slug: "kim-jong-un-kunjungi-china-undangan-xi-jinping",
+  title: "Kim Jong Un Akan Kunjungi China atas Undangan Xi Jinping",
+  subtitle: "Rencana kunjungan kenegaraan ini menjadi sorotan di tengah perkembangan hubungan diplomatik Asia Timur.",
+  category: "Dunia",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/dunia/kimjongun.png",
+  caption: "Kim Jong Un dan Xi Jinping dalam pertemuan diplomatik. Foto: ANTARA.",
+  content: [
+    "Pemimpin Korea Utara Kim Jong Un dikabarkan akan melakukan kunjungan kenegaraan ke China atas undangan Presiden Xi Jinping. Informasi tersebut dikonfirmasi oleh media pemerintah kedua negara pada Senin (30/11/2026).",
+    { h: "Kunjungan Kedua dalam Waktu Singkat" },
+    "Rencana perjalanan ini menjadi perhatian karena Kim Jong Un sebelumnya juga melakukan kunjungan singkat ke wilayah perbatasan China pada Oktober lalu. Kunjungan terbaru tersebut menunjukkan upaya kedua negara untuk terus menjaga hubungan diplomatik.",
+    "Namun, pemerintah China dan Korea Utara belum mengungkapkan secara terperinci tanggal maupun lokasi agenda kunjungan tersebut.",
+    { h: "Hubungan China dan Korea Utara" },
+    "Perkembangan ini berlangsung di tengah dinamika geopolitik Asia Timur, termasuk hubungan Korea Utara dengan Rusia serta persaingan kepentingan antara China dan Amerika Serikat.",
+    "Para pengamat menilai pertemuan kedua pemimpin berpotensi menjadi momentum penting untuk membahas kerja sama bilateral dan perkembangan keamanan kawasan.",
+    "Sumber: Yonhap News Agency, Reuters, The Guardian."
+  ]
+},
+
+/* 9. ASTRONAUT PAKISTAN */
+{
+  slug: "astronaut-pakistan-kembali-dari-tiangong",
+  title: "Astronaut Pertama Pakistan Kembali ke Bumi Usai Misi Bersejarah",
+  subtitle: "Muhammad Zeeshan Ali menyelesaikan misi lima hari di stasiun luar angkasa Tiangong milik China.",
+  category: "Dunia",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/dunia/astrounout.jpeg",
+  caption: "Muhammad Zeeshan Ali setelah kembali ke Bumi. Foto: CNSpaceflight.",
+  content: [
+    "Astronaut Pakistan Muhammad Zeeshan Ali berhasil kembali ke Bumi pada Senin (30/11/2026) setelah menjalani misi selama lima hari di stasiun luar angkasa Tiangong milik China. Kepulangannya menjadi momen bersejarah bagi program antariksa Pakistan.",
+    { h: "Kembali Bersama Dua Astronaut China" },
+    "Zeeshan Ali tiba di Bumi menggunakan kapsul Shenzhou-23 bersama dua astronaut China, Zhang Zhiyuan dan Lai Ka-ying. Kapsul tersebut mendarat di lokasi pendaratan Dongfeng, wilayah Mongolia Dalam, China.",
+    "Badan antariksa China melaporkan bahwa ketiga awak berada dalam kondisi fisik yang baik setelah proses pendaratan.",
+    { h: "Misi Penelitian di Luar Angkasa" },
+    "Selama berada di Tiangong, Zeeshan Ali berpartisipasi dalam sejumlah eksperimen ilmiah yang melibatkan kerja sama China dan Pakistan, termasuk penelitian bidang ilmu hayati dan material.",
+    "Misi ini menjadikannya orang Pakistan pertama yang mencapai orbit Bumi sekaligus warga negara asing pertama yang mengunjungi stasiun luar angkasa Tiangong.",
+    "Sumber: Associated Press, Reuters, Channel News Asia, Radio Pakistan."
+  ]
+},
+
+/* 10. GEMPA ALASKA */
+{
+  slug: "gempa-magnitudo-75-guncang-alaska-peringatan-tsunami",
+  title: "Gempa M 7,5 Guncang Alaska, Peringatan Tsunami Sempat Dikeluarkan",
+  subtitle: "Gempa kuat di Kepulauan Aleutian memicu peringatan tsunami sebelum akhirnya dicabut oleh otoritas.",
+  category: "Dunia",
+  author: "Redaksi Lynx",
+  date: "2026-11-30",
+  image: "assets/images/dunia/gempa.png",
+  caption: "Ilustrasi aktivitas seismik di wilayah Alaska. Foto: KGW8",
+  content: [
+    "Gempa bumi berkekuatan magnitudo 7,5 mengguncang wilayah Kepulauan Aleutian di Alaska pada Minggu malam waktu setempat. Guncangan kuat tersebut sempat memicu peringatan tsunami bagi sejumlah wilayah di sekitar kepulauan.",
+    { h: "Peringatan Tsunami Dicabut" },
+    "Otoritas setempat sempat mengeluarkan peringatan tsunami untuk beberapa kawasan, termasuk Kepulauan Pribilof. Namun, peringatan tersebut kemudian diturunkan dan akhirnya dicabut setelah pemantauan lebih lanjut.",
+    "Sistem Peringatan Tsunami Amerika Serikat menyatakan bahwa gempa tersebut tidak menimbulkan ancaman tsunami bagi wilayah pesisir Pasifik lainnya di Amerika Serikat maupun Kanada.",
+    { h: "Alaska Termasuk Wilayah Rawan Gempa" },
+    "Alaska merupakan salah satu wilayah dengan aktivitas seismik tinggi karena berada di kawasan Cincin Api Pasifik atau Pacific Ring of Fire. Pergerakan lempeng tektonik di kawasan tersebut kerap memicu aktivitas gempa bumi.",
+    "Masyarakat di wilayah terdampak tetap diimbau mengikuti informasi resmi dari otoritas setempat mengenai perkembangan aktivitas seismik.",
+    "Sumber: Reuters."
+  ]
+},
+
+/* 11/29 */
+
   {
     slug: "gta-vi-pecahkan-rekor-penjualan",
     title: "GTA VI Pecahkan Rekor: 32 Juta Kopi Terjual dalam Hitungan Hari",
